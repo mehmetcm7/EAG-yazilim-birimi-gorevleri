@@ -1,0 +1,6 @@
+ Bir görüntü küçük ve sayıca çok piksel yani noktalardan oluştuğunu biliyorum.Her pikselin bir renk değeri oluyormuş ve bu 
+ değer matrixler ile gösteriliyormuş.Örneğin bir pikselin kırmızı, yeşil ve mavi renk miktarı sayılarla tutulur. Çözünürlüğünde
+ piksel sayısıyla  orantılı oldugunu biliyorum artar ve görüntü kalitesini ifade ediyor.Bilgisayar için bir resim 
+aslında sayılardan oluşan bir matris denilebilir. Bu hafta yaptığım çalışmalarda bir görüntünün gri tonlamaya çevrildiğini ve 
+daha sonra kenarlarının bulunabildiğini gördüm. Benim anladığım kadarıyla ve yaptıgım araştırma ile gri tonlamada renk bilgileri
+azaldığı için veri miktarı da azalır. Bu yüzden bazı işlemleri daha kolay yapabiliyor.

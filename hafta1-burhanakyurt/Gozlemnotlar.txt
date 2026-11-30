@@ -1,0 +1,25 @@
+GÖZLEM NOTLARI
+
+1- Canny Kenar Algılama
+
+İlk olarak Canny algoritmasını kullanarak görüntü üzerindeki kenarları tespit ettim.100-200 değerlerinde 
+aracın dış hatları ve bazı detaylar başarılı bir şekilde buldu.50-100 değerlerini kullandığımda daha 
+fazla kenar tespit etti. Görüntü daha detaylı hale geldi.150-300 ve üzerindeki değerlerde ise yalnızca belirgin kenarlar kaldı.
+Küçük detayların bir kısmı kayboldu ve görüntü daha sade hale geldi.
+
+
+2-Webcam Üzerinde Canlı Kenar Algılama
+
+Webcam görüntüsü alınarak gerçek zamanlı kenar algılama uygulandı.Kamera görüntüsündeki gözlük kutusu,kendi resmim,ve arka plan
+beyaz çizgiler şeklinde görüntülendi.Nesneler hareket ettirildiğinde kenarlar da anlık olarak güncellendi. Böylece kenar 
+algılama işleminin fotoğraflar dışında hareketli resimlerdede uygulanabildiği gördüm.
+
+
+3- Renk Maskeleme
+
+İlk olarak kırmızı renk için maske oluşturuldu. Kırmızı renkli araba üzerinde  kırmızı tonlara 
+ait bölgelerin beyaz olarak işaretlendiği ve diğer bölgelerin büyük ölçüde siyah olarak görüntülendiğini gözlemledim.Daha sonra 
+aynı işlem mavi renk üzerinde uygulandım. Mavi renkli araçta da mavi tonlara sahip bölgeler beyaz olarak görüntülerken diğer
+bölgeler siyah olarak kaldı.Kullanılan renk aralığına göre bazı bölgelerin tam olarak seçilemediği veya kısmen seçildiğini öğrendim. 
+Bu durum renk tonlarının ve ışık koşullarının sonuçları etkilediğini kanıtlamış oldu.Belirli renklere
+sahip bölgelerin görüntü içerisinden ayırt edilebildiğini anladım.
